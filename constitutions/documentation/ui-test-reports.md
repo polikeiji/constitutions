@@ -24,7 +24,7 @@ flowchart TD
     accDescr: A UI ticket's pull request is opened first, so its URL exists. The UI is then exercised and each screen captured, and the captures are written into one self-contained HTML report carrying the test date and the PR link. That file is committed under the test-reports tree and indexed by its folder README, which is what puts it on the docs site. Where the coding agent can publish a rendered page, the same file is also published there and the PR body links it; otherwise the PR body links the stored copy.
     pr["Pull request opened"] --> run["Exercise the UI, capture each screen"]
     run --> write["Write one self-contained HTML report"]
-    write --> store["Commit under docs/test-reports/"]
+    write --> store["Commit under test-reports/"]
     store --> index["Add the row to the folder README"]
     index --> site["The docs site serves it"]
     write --> pub{"Agent can publish a rendered page?"}
@@ -63,7 +63,8 @@ all.
 
 ## Where it lives
 
-Reports live in one tree, under a folder per surface:
+Reports live in one tree, `test-reports/` at the documentation root or `qa/test-reports/`
+in a [grouped tree](tree-shape-grouped.md), under a folder per surface:
 
 ```text
 docs/test-reports/

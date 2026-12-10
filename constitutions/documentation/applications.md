@@ -64,7 +64,9 @@ this file says what `tech-stack.md`, `architecture/` and `tests.md` contain.
 9. `tests.md` lists each automated suite: its kind — unit, integration, end-to-end — what it
    covers and what it leaves to another suite, what it needs in order to run, such as a
    database, an emulator, or credentials, and the command that runs it, linked where that
-   command lives in a script or task file.
+   command lives in a script or task file. In a [grouped tree](tree-shape-grouped.md) these
+   suites are documented under `qa/` instead, the application's folder index links them,
+   and rules 9 to 12 govern those pages as they would `tests.md`.
 10. Results are links, never figures. Each suite links its latest run on the default branch,
     and coverage links the page the coverage tool produces. A pass count or a percentage
     typed into the document is true for one commit and reads as true for every commit after
@@ -75,8 +77,9 @@ this file says what `tech-stack.md`, `architecture/` and `tests.md` contain.
     hand-written one.
 11. Evidence that one change was tested is its [UI test report](ui-test-reports.md) where
     the change is visible, and the pull request's checks where it is not. `tests.md` links
-    the `test-reports/` index rather than listing reports: that index already lists every
-    one, and a second list is the one that misses the next.
+    the `test-reports/` index (`qa/test-reports/` in a grouped tree) rather than listing
+    reports: that index already lists every one, and a second list is the one that misses
+    the next.
 12. A suite that is skipped, quarantined, or not run in CI says so in `tests.md`, with the
     reason. A suite the document calls running and CI no longer runs is evidence nobody is
     collecting, presented as evidence somebody is.

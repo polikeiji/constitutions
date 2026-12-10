@@ -54,9 +54,10 @@ docs/adrs/0005-host-docs-on-a-static-site/
    is kept where the folder already uses one (`docs/specs/billing/billing-invoices.md`). A
    prefix groups separate subjects; a folder holds one subject that split, except where
    rule 5's siblings do.
-5. Folders nest no more than two levels below the documentation root.
-   `docs/<application>/software-design/` is the deepest permitted; a third level means the
-   area belongs at the top of the tree instead — see [tree-shape.md](tree-shape.md).
+5. Folders nest no more than two levels below the documentation root, or below the group
+   folder in a [grouped tree](tree-shape-grouped.md). `docs/<application>/software-design/`
+   is the deepest permitted; a third level means the area belongs at the top of the tree
+   instead — see [tree-shape.md](tree-shape.md).
    An over-budget document in a folder at that depth has no room for a sub-folder, so it
    splits into sibling files in the same folder. So does a document whose name the tree
    fixes, at any depth: `tech-stack.md`, `ui-catalogue.md` and `tests.md` in

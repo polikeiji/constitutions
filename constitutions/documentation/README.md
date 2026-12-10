@@ -13,6 +13,7 @@ themselves.
 | [Document sizing](document-sizing.md) | The five-minute read budget, how to measure it, what is exempt |
 | [File organization](file-organization.md) | Splitting an over-budget document into a folder, folder `README.md` indexes, frontmatter |
 | [Tree shape](tree-shape.md) | What the top level of the documentation tree is organised around, and where a new document goes |
+| [Tree shape: the grouped top level](tree-shape-grouped.md) | The alternative top level that groups what the project runs under one folder and its test records under another |
 | [Cross-referencing](cross-referencing.md) | One home per fact, which document owns what, removing duplicates, link mechanics |
 | [Diagrams](diagrams.md) | What a diagram achieves in any format, when one is required, choosing the type |
 | [Diagram style](diagrams-style.md) | Diagram size, accessibility, verification, and what a drawn layout carries |
