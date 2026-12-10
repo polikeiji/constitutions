@@ -13,7 +13,7 @@ link:
 ```mermaid
 flowchart TD
     accTitle: Splitting a document that is over the read budget
-    accDescr: A document inside the budget is left as one file. One over it becomes a folder named after the file, split by reader question, with a README indexing the new files; the original is then deleted and every inbound link and the parent README repointed. A document already in the deepest permitted folder, or one whose name the tree fixes, splits into sibling files instead: the original keeps its path and its opening, each new file is listed in that folder's README, and every inbound link to a moved section is repointed.
+    accDescr: A document inside the budget is left as one file. One over it becomes a folder named after the file, split by reader question, with a README indexing the new files; the original is then deleted and every inbound link and the parent README repointed. A document already in the deepest permitted folder, or one whose name the tree fixes, splits into sibling files instead: the original stays, keeping its path and its opening, each new file is listed in that folder's README, and every inbound link to a moved section is repointed. No folder is added, so the parent README does not change.
     check{"Over the five-minute budget?"} -->|no| keep["Leave it as one file"]
     check -->|yes| depth{"In the deepest permitted folder?"}
     depth -->|no| fixed{"Does the tree fix its name?"}
@@ -21,7 +21,7 @@ flowchart TD
     depth -->|yes| sibling["Split by reader question into sibling files sharing its name as a prefix"]
     fixed -->|yes| sibling
     sibling --> listed["List each new file in the folder's README.md"]
-    listed --> links
+    listed --> moved["Repoint inbound links to each moved section"]
     folder --> split["Split by reader question, one file each"]
     split --> index["Write README.md indexing every new file"]
     index --> remove["Delete the original file"]
@@ -46,7 +46,8 @@ docs/adrs/0005-host-docs-on-a-static-site/
    `part-1.md` and `part-2.md` are the sign of a document halved instead, and neither half
    reads alone.
 3. The original file is deleted in the same commit that adds the folder, and every inbound
-   link to it is repointed. A redirect stub is not a substitute.
+   link to it is repointed. A redirect stub is not a substitute. On the sibling route of
+   rule 5 no folder is added and the original stays, keeping what a reader arrives at first.
 4. File names are lowercase kebab-case with a `.md` extension, named for the subject.
    Related documents share a filename prefix so the directory sorts into groups
    (`onboarding-overview.md`, `onboarding-email-verification.md`), and a folder-name prefix
