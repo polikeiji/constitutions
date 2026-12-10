@@ -56,7 +56,9 @@ and this file extends them rather than repeating them.
 ### Evaluations
 
 9. `agents/` carries the evaluation-pipeline design [tree-shape.md](tree-shape.md) places
-   there, one entry per evaluation suite:
+   there, one entry per evaluation suite. In a [grouped tree](tree-shape-grouped.md) the
+   design moves to `qa/<agent>-evaluation/`, beside the cases, harness and judge it
+   describes, and `agents/` links it. Either way, each suite's entry carries:
    - **what it evaluates** — the behaviours, the graders that score them (exact match, a
      rubric, a model acting as judge, named by its own model ID), and the threshold a run
      has to meet;

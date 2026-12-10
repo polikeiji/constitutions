@@ -21,6 +21,9 @@ docs/
                        named for their kind (banks/); document-sizing rule 11 exempts their fences
 ```
 
+[tree-shape-grouped.md](tree-shape-grouped.md) sets out an alternative that groups what the
+project runs and its test records.
+
 An application is a folder because that is the noun a reader arrives with. Someone asking
 how the admin console is built does not know whether the answer was filed as architecture,
 as a plan or as a guide, and under a tree organised by document type they have to open all
@@ -57,13 +60,13 @@ There is no `plans/`: how something is intended to be built is written in its ti
   tech-stack.md     the stack drawn, with versions and why each piece is there
   software-design/  class, package, flow and sequence diagrams
   agents/           where the application has AI agents: their map, interactions and triggers,
-                    plus the evaluation-pipeline design
+                    plus the evaluation-pipeline design (qa/ in a grouped tree)
   data-design/      where the application owns a database: the ERD
   api/              where the application publishes a contract: the generated document and
                     the page that renders it, a page of its own beside the folder's README.md
   ui-catalogue.md   where the application generates a component catalogue: how it is built
   tests.md          the automated test suites, their current results and coverage, and where
-                    the evidence lives
+                    the evidence lives (qa/ in a grouped tree)
   guides/           the one-time procedures a human runs for it: consoles, accounts, registrations
 ```
 
@@ -95,13 +98,13 @@ the answer.
 ## Depth
 
 [file-organization.md](file-organization.md) rule 5 caps a folder two levels below the
-documentation root, and an application's section folder sits exactly at that cap. A section
-outgrowing one file splits into prefixed sibling files inside that same folder,
-`software-design-session-flow.md` beside `software-design-hint-flow.md`, by rule 4 of the
-same document. So does a file whose name this tree fixes, at any depth: `tech-stack.md`
-stays and keeps its opening, with `tech-stack-agents.md` beside it. A third level is the
-sign that the section has become an area of its own, and an area belongs at the top of the
-tree.
+documentation root, or below the group folder in a grouped tree, and an application's
+section folder sits exactly at that cap. A section outgrowing one file splits into prefixed
+sibling files inside that same folder, `software-design-session-flow.md` beside
+`software-design-hint-flow.md`. So does a file whose name this tree fixes, at any depth:
+`tech-stack.md` stays and keeps its opening, with `tech-stack-agents.md` beside it. A third
+level is the sign that the section has become an area of its own, and an area belongs at the
+top of the tree.
 
 ## What dissolves into it
 
@@ -115,8 +118,7 @@ file under a name that promised the project's.
 
 There is no `docs/guides/`. Bringing the stack up is something every contributor does rather
 than a procedure someone runs once, so it becomes the top-level `local-development/`. Every
-other guide moves to the folder whose readers would be wrong without it —
-[cross-referencing.md](cross-referencing.md) rule 7 read against a folder.
+other guide moves to the folder whose readers would be wrong without it.
 
 That a runbook is operational rather than descriptive is true, and is not the question. It
 is still about one thing the project runs, and the reader who needs it arrives at that
