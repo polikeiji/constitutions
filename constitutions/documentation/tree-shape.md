@@ -21,8 +21,8 @@ docs/
                        named for their kind (banks/); document-sizing rule 11 exempts their fences
 ```
 
-A project may instead group these folders, as [tree-shape-grouped.md](tree-shape-grouped.md)
-sets out.
+[tree-shape-grouped.md](tree-shape-grouped.md) sets out an alternative that groups what the
+project runs and its test records.
 
 An application is a folder because that is the noun a reader arrives with. Someone asking
 how the admin console is built does not know whether the answer was filed as architecture,
