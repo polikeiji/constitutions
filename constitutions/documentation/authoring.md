@@ -57,7 +57,9 @@ on one numbering, as [diagrams-style.md](diagrams-style.md) resumes
 These documents are dropped into projects driven by different tools, so the body says "the
 coding agent" rather than a product name. A specific tool is named only where it is a
 genuine dependency: `gh` in a GitHub Projects constitution is a real requirement, an
-assistant named in a style rule is not.
+assistant named in a style rule is not. The exception is a table marked as examples and
+carrying the date it was checked, which may name products, as may the notes on its entries.
+It lives in a file of its own, so a refresh never touches a rule.
 
 ## The upstream line
 

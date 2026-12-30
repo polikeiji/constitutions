@@ -28,6 +28,9 @@ project needs it.
 - **[CI/CD pipelines](constitutions/ci-cd/README.md)** — which pipelines a repository
   carries, what each one guarantees, how long a pull request may wait on them, and the
   choices that cannot be read off the code.
+- **[Security](constitutions/security/README.md)** — the types of security scan, example
+  solutions for each, what a project decides about every one, and the limits a run stays
+  inside.
 - **[Python](constitutions/python/README.md)** — the toolchain, the type policy, and the
   shape of the code under it: uv, ruff, mypy, Pydantic v2, FastAPI, pytest.
 - **[TypeScript](constitutions/typescript/README.md)** — the same for TypeScript and React:
@@ -84,7 +87,7 @@ the model now gets right unprompted is noise, and cutting noise is the whole arg
 
 That judgement is made in use rather than measured. Nothing here is scored: a suite that
 could settle *does this document still earn its context?* needs a task corpus and a grader
-per constitution, which is more apparatus than the eight here justify. The reading comes
+per constitution, which is more apparatus than the documents here justify. The reading comes
 off the artifact instead — whether the ADR or the spec came out right from the document
 alone. The eval condition in the bar above is a condition on skills, which carry an exact
 right answer to grade; a constitution does not.
