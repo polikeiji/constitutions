@@ -71,13 +71,16 @@ switched on, or about a vulnerability published since the last change.
    exposure.
 5. **Credentials given to a scanner are read-only and scoped to its target.** A test account
    used by active DAST needs to write, and exists only in the disposable environment.
-6. **A scanner is pinned to a commit SHA, a digest or a checksum**, never to a tag. A scanner
-   is itself a supply-chain risk, because it runs with access to what it scans. In March 2026
-   attackers published malicious Trivy releases and moved the version tags of its GitHub
-   Actions to code that stole credentials
+6. **A scanner the project runs is pinned to a commit SHA, a digest or a checksum**, never to
+   a tag, and so is whatever it downloads to run. A scanner is itself a supply-chain risk,
+   because it runs with access to what it scans. In March 2026 attackers published malicious
+   Trivy releases and moved the version tags of its GitHub Actions to code that stole
+   credentials
    ([CVE-2026-33634](https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23)).
-   For a scanner's action this replaces the major-version pin
+   Some projects that had pinned the action were still exposed, because the pinned commit
+   fetched a second action by tag. For a scanner's action this replaces the major-version pin
    [Writing a workflow](../ci-cd/writing-a-workflow.md) gives other actions, since a major
-   version is a tag that can be moved the same way.
+   version is a tag that can be moved the same way. A hosted scanner can't be pinned, so what
+   limits it is the access it is given.
 7. **Where a solution sends code or findings to a third party, the project records what is
    sent and to whom.** A list of unfixed findings is as sensitive as the code.

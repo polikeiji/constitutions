@@ -32,7 +32,8 @@ Checked: 2026-12-30.
 - **Defender for Cloud has a free and a paid posture plan.** Foundational CSPM costs nothing;
   Defender CSPM is billed by resource.
 - **Trivy was compromised in March 2026.** It is maintained and stays on the list, and that
-  incident is the reason [Running scans](running-scans.md#safety-limits) pins every scanner.
+  incident is the reason for the pinning rule in
+  [Running scans](running-scans.md#safety-limits).
 
 ## Keeping the table current
 
