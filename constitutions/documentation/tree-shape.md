@@ -14,6 +14,7 @@ docs/
   <batch-process>/     one folder per batch process, carrying the same sections
   devops/              the pipeline inventory: trigger, environment, secrets
   cloud/               the cloud architecture diagram and the monthly cost estimate
+  security/            one document per security scan in use, and the reports of its runs
   saas/                paid services outside the cloud account, and their monthly cost
   specs/ adrs/ constitutions/ legal/ test-reports/ business-plan/   organised by document type
   design-handoffs/     one folder per prototype a coding agent is building from, deleted once shipped

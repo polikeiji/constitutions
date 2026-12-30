@@ -20,7 +20,7 @@ docs/
     unit-tests/          one page per application: the suites that need no deployed environment
     integration-tests/   the suites run against a deployed environment
     <agent>-evaluation/  one folder per evaluated agent: its cases, harness and judge
-    security-scans/      where the project keeps them: what each scan covers and its latest run
+  security/              one document per security scan in use, and the reports of its runs
   specs/ adrs/ constitutions/ legal/ business-plan/   organised by document type, as in the flat tree
   design-handoffs/
   <reference-data>/
@@ -46,6 +46,12 @@ hold unchanged inside the group.
 reader searches by, the test the flat tree already applies to `test-reports/`. A reviewer
 asking what was tested, and how, finds every suite and every report in one place rather than
 one application folder at a time.
+
+`security/` stays at the top, in neither group. `qa/` records whether the product does what
+it should, while security also covers the cloud account, the pipelines and the dependencies.
+What the folder holds is in [scan-documents.md](../security/scan-documents.md). A project
+that grouped its tree while scans were still filed under `qa/` moves them to `security/`, and
+records the move where it recorded the grouping.
 
 ## Recorded once, never mixed
 
