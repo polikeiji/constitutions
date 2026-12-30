@@ -14,6 +14,7 @@ instruction.
 | [Business plans](business-plans/README.md) | What an investor-facing business plan covers, and what every figure in it rests on |
 | [GitHub Projects](github-projects/README.md) | How tickets are written, and how one gets from the board to a reviewed PR |
 | [CI/CD pipelines](ci-cd/README.md) | Which pipelines a repository carries, what each one guarantees, and how long a pull request waits on them |
+| [Security](security/README.md) | Which types of security scan exist, what a project decides about each one, and the safety limits a run stays inside |
 | [Python](python/README.md) | Python standards: uv, ruff, mypy, Pydantic v2, FastAPI, pytest |
 | [TypeScript](typescript/README.md) | TypeScript and React standards: Bun, Biome, strict types, React 19 |
 | [Bicep](bicep/README.md) | Azure infrastructure-as-code: CAF naming, linting, modules, security |
