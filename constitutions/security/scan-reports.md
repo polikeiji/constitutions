@@ -47,7 +47,8 @@ YYYY-MM-DD-<ticket>-<type>.html
   with its finding counts by severity. The last-run cell in `security/README.md` changes in
   that same commit.
 - **A report is never edited or deleted after it merges.** It says what was true on its date.
-  A fix is recorded in the next report, under what changed.
+  A fix is recorded in the next report, under what changed. The one exception is removing
+  what should never have been in it, under [What stays out](#what-stays-out).
 - Machine output such as SARIF or JSON isn't committed. The report is the record.
 
 **There is no retrofit.** Reports written before a project adopts these rules keep their
@@ -57,8 +58,12 @@ document under an old date.
 ## What stays out
 
 No secret, token, cookie, personal data or step-by-step exploit appears in a report. A
-finding names where a credential was found and what kind it is, never its value. Since a
-merged report is never edited, this is checked before the merge.
+finding names where a credential was found and what kind it is, never its value. This is
+checked before the merge, because git history keeps whatever was merged.
+
+Where one of these is found in a merged report, it is removed and nothing else changes. The
+report's row in `scan-reports/README.md` records the date and what kind of thing was removed.
+A secret is also rotated, since removing it from the file leaves it in the history.
 
 ## Never published publicly
 
