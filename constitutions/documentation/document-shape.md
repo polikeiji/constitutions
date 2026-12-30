@@ -16,9 +16,9 @@ is particular to it, and where that document says nothing, this one governs.
    it without a plugin. A document kept in a wiki, a `.docx`, or a shared drive is invisible
    to the change that makes it wrong, which is how it stays wrong.
 2. Where another format is the deliverable, the markdown is the source it is generated from.
-   A [UI test report](ui-test-reports.md) is the exception: the rendered page with its
-   screenshots embedded is itself the artifact, and there is no markdown it could be
-   generated from.
+   A [UI test report](ui-test-reports.md) and a
+   [security scan report](../security/scan-reports.md) are the exceptions: the rendered page
+   is itself the artifact, and there is no markdown it could be generated from.
 3. Formatting stays to what renders on the code host and in a plain viewer both: headings,
    lists, tables, links, images, fenced code, and Mermaid — see [diagrams.md](diagrams.md).
    Raw HTML renders in some viewers and shows as markup in the rest, so an SVG is a file the
